@@ -1,7 +1,6 @@
 # BMI Tracker — Android App
 
 A clean, attractive **Android BMI Calculator** app built with Java.  
-This is the Android equivalent of the original console-based [BMI-Calculator-Health-Indicator](https://github.com/yogeshkumarsaini/BMI-Calculator-Health-Indicator), rebuilt as a full Android application using only the concepts taught in class.
 
 ---
 
@@ -127,5 +126,4 @@ Adapter       →  BmiRecordAdapter.java bridges data → RecyclerView
 
 ## Author
 
-Mini project for Android Development coursework.  
-Based on the original console project concept by [@yogeshkumarsaini](https://github.com/yogeshkumarsaini/BMI-Calculator-Health-Indicator).
+Mini project for Android Development coursework built by Zujajah Batool
