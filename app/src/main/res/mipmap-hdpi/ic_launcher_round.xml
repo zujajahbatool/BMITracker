@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fallback round launcher icon for API 24-25 (pre-adaptive-icon).
+    Devices on API 26+ will use the adaptive icon from mipmap-anydpi-v26/.
+-->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/ic_launcher_background" />

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── App palette ───────────────────────────────────── -->
+    <!-- Deep navy background -->
+    <color name="bg_dark">#0D1B2A</color>
+
+    <!-- Slightly lighter card surface -->
+    <color name="card_surface">#162032</color>
+
+    <!-- Teal accent -->
+    <color name="teal_400">#2DD4BF</color>
+    <color name="teal_600">#0D9488</color>
+
+    <!-- Text shades -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_hint">#475569</color>
+
+    <!-- Subtle divider -->
+    <color name="divider">#1E3A52</color>
+
+    <!-- BMI category colours (also referenced in BmiCalculator.java as hex strings) -->
+    <color name="bmi_underweight">#F59E0B</color>
+    <color name="bmi_normal">#10B981</color>
+    <color name="bmi_overweight">#F97316</color>
+    <color name="bmi_obese">#EF4444</color>
+
+    <!-- Required by Material / AppCompat -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>
